@@ -1,0 +1,22 @@
+driver,value,grade,unit
+premium,25,E,percentage points
+debt,650,E,USD m
+rate,9,E,percentage points
+growth,2,E,percentage points
+marginGain,1,E,percentage points
+exit,8,E,x
+stressGrowth,-5,E,percentage points
+stressMargin,-3,E,percentage points
+stressExit,6,E,x
+tax,25,E,percentage points
+capex,5,E,percentage points
+wacc,11,E,percentage points
+terminal,1,E,percentage points
+hurdle,20,E,percentage points
+minMOIC,1,E,x
+minSponsor,30,E,percentage points
+leverage,4,E,x
+coverage,1.5,E,x
+reserve,150,E,USD m
+roll,3,E,percentage points
+pool,10,E,percentage points

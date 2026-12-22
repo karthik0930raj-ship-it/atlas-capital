@@ -1,0 +1,21 @@
+Owner,Risk,Evidence or assumption,Likelihood,Severity,Exposure basis,Lead indicator,Response,Residual,Status
+CEO,Cloud substitution,$45m noncloud ARR decline,Unknown,High,$45m noncloud ARR decline,renewal gap,protect dual-run customers,Unverified,Open
+CFO,Cash immobility,$413m abroad,Unknown,High,$413m abroad,domestic weekly balances,obtain local opinions,Unverified,Open
+CRO,Price erosion,$1512m total ARR,Unknown,High,$1512m total ARR,discount at renewal,set price floors,Unverified,Open
+CTO,Competitive displacement,$700m cloud ARR,Unknown,High,$700m cloud ARR,query cost gap,test representative queries,Unverified,Open
+Customer success,Logo churn,$812m residual ARR,Unknown,High,$812m residual ARR,unused capacity,assign executive sponsors,Unverified,Open
+Product,Feature adoption,2% modeled sales growth,Unknown,High,2% modeled sales growth,trial conversion,gate product releases,Unverified,Open
+HR,Compensation leakage,$125m LTM SBC,Unknown,High,$125m LTM SBC,regretted attrition,fund retention in cash,Unverified,Open
+Sales,Pipeline slippage,$399m quarterly sales,Unknown,High,$399m quarterly sales,stage aging,audit forecasts,Unverified,Open
+Operations,Infrastructure inflation,5% investment assumption,Unknown,High,5% investment assumption,cost per query,renegotiate reservations,Unverified,Open
+Integration,Execution overrun,$12m transition expense,Unknown,High,$12m transition expense,missed milestones,delay irreversible cuts,Unverified,Open
+Treasurer,Rate reset,650 debt,Unknown,High,100bp costs 6.5 per year initially,lender quotes,fix rate,Unverified,Open
+Counsel,Voting block,117% vendor institutions,Unknown,High,entire closing conditional,record date shares,reconcile proxy,Unverified,Open
+Controller,Litigation distortion,326 net receipt,Unknown,High,326 FCF overstatement,unusual receipts,isolate ledger,Unverified,Open
+Sponsor,Exit compression,391 Y5 EBITDA,Unknown,High,391 EV per turn,peer repricing,delay sale,Unverified,Open
+Tax,Lost deductions,60 PPA amortization,Unknown,High,15 tax per year,tax basis opinion,exclude shield,Unverified,Open
+Treasurer,Reserve shortfall,150 policy reserve,Unknown,High,150 liquidity floor,weekly burn,require backstop,Unverified,Open
+Controller,Lease double count,96 assumed payoff,Unknown,High,96 closing use,payoff statement,tie equipment ledger,Unverified,Open
+Board,Incentive dilution,10% profit share,Unknown,High,33 base payout,vested pool,cap pool,Unverified,Open
+Sponsor,Auction pressure,33.07 close,Unknown,High,302 per ten premium points,rival indications,enforce ceiling,Unverified,Open
+Finance,Terminal value bias,53% PV share,Unknown,High,over half of EV,growth spread,stress WACC,Unverified,Open

@@ -1,0 +1,142 @@
+ticker,url,grade,retrieved
+DBX,https://stockanalysis.com/stocks/dbx/financials/,C,2026-12-21T15:18:17.568932+00:00
+DBX,https://stockanalysis.com/stocks/dbx/financials/cash-flow-statement/,C,2026-12-21T15:18:17.679013+00:00
+DBX,https://stockanalysis.com/stocks/dbx/financials/balance-sheet/,C,2026-12-21T15:18:17.710022+00:00
+DBX,https://stockanalysis.com/stocks/dbx/statistics/,C,2026-12-21T15:18:17.549592+00:00
+DBX,https://stockanalysis.com/stocks/dbx/history/,C,2026-12-21T15:18:17.557758+00:00
+BOX,https://stockanalysis.com/stocks/box/financials/,C,2026-12-21T15:18:17.645001+00:00
+BOX,https://stockanalysis.com/stocks/box/financials/cash-flow-statement/,C,2026-12-21T15:18:17.744834+00:00
+BOX,https://stockanalysis.com/stocks/box/financials/balance-sheet/,C,2026-12-21T15:18:17.849461+00:00
+BOX,https://stockanalysis.com/stocks/box/statistics/,C,2026-12-21T15:18:17.581365+00:00
+BOX,https://stockanalysis.com/stocks/box/history/,C,2026-12-21T15:18:17.494365+00:00
+PRGS,https://stockanalysis.com/stocks/prgs/financials/,C,2026-12-21T15:18:18.509249+00:00
+PRGS,https://stockanalysis.com/stocks/prgs/financials/cash-flow-statement/,C,2026-12-21T15:18:18.928861+00:00
+PRGS,https://stockanalysis.com/stocks/prgs/financials/balance-sheet/,C,2026-12-21T15:18:18.828566+00:00
+PRGS,https://stockanalysis.com/stocks/prgs/statistics/,C,2026-12-21T15:18:18.527051+00:00
+PRGS,https://stockanalysis.com/stocks/prgs/history/,C,2026-12-21T15:18:18.492257+00:00
+QLYS,https://stockanalysis.com/stocks/qlys/financials/,C,2026-12-21T15:18:18.954263+00:00
+QLYS,https://stockanalysis.com/stocks/qlys/financials/cash-flow-statement/,C,2026-12-21T15:18:19.010067+00:00
+QLYS,https://stockanalysis.com/stocks/qlys/financials/balance-sheet/,C,2026-12-21T15:18:19.002069+00:00
+QLYS,https://stockanalysis.com/stocks/qlys/statistics/,C,2026-12-21T15:18:18.849940+00:00
+QLYS,https://stockanalysis.com/stocks/qlys/history/,C,2026-12-21T15:18:18.859783+00:00
+TDC,https://stockanalysis.com/stocks/tdc/financials/,C,2026-12-21T15:18:19.844665+00:00
+TDC,https://stockanalysis.com/stocks/tdc/financials/cash-flow-statement/,C,2026-12-21T15:18:19.873097+00:00
+TDC,https://stockanalysis.com/stocks/tdc/financials/balance-sheet/,C,2026-12-21T15:18:20.194898+00:00
+TDC,https://stockanalysis.com/stocks/tdc/statistics/,C,2026-12-21T15:18:20.318830+00:00
+TDC,https://stockanalysis.com/stocks/tdc/history/,C,2026-12-21T15:18:20.052392+00:00
+PAYC,https://stockanalysis.com/stocks/payc/financials/,C,2026-12-21T15:18:20.516408+00:00
+PAYC,https://stockanalysis.com/stocks/payc/financials/cash-flow-statement/,C,2026-12-21T15:18:20.569589+00:00
+PAYC,https://stockanalysis.com/stocks/payc/financials/balance-sheet/,C,2026-12-21T15:18:20.587610+00:00
+PAYC,https://stockanalysis.com/stocks/payc/statistics/,C,2026-12-21T15:18:20.479765+00:00
+PAYC,https://stockanalysis.com/stocks/payc/history/,C,2026-12-21T15:18:20.311833+00:00
+TDC,https://stockanalysis.com/stocks/tdc/financials/?p=quarterly,C,2026-12-21T15:24:12.265757+00:00
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000162828026012671/tdc-20251231.htm,A,2026-12-21
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000162828026071377/tdc-20260930.htm,A,2026-12-21
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676126000020/tdc-20260514.htm,A,2026-12-21
+DBX,https://www.sec.gov/Archives/edgar/data/1467623/000146762326000058/q32026er-exhibit991q2xq4.htm,B,2026-12-21
+BOX,https://www.sec.gov/Archives/edgar/data/1372612/000119312526485187/box-20261031.htm,A,2026-12-21
+QLYS,https://www.sec.gov/Archives/edgar/data/1107843/000110784326000043/qlys-20261109xex991.htm,B,2026-12-21
+PRGS,https://www.sec.gov/Archives/edgar/data/876167/000087616726000110/exhibit991-q32026earningsr.htm,B,2026-12-21
+PAYC,https://www.sec.gov/Archives/edgar/data/1590955/000119312526447248/payc-ex99_1.htm,B,2026-12-21
+AYX,https://www.alteryx.com/about-us/newsroom/press-release/alteryx-enters-into-definitive-agreement-to-be-acquired-by-clearlake-capital-group-and-insight-partners-for-4-4-billion,B,2026-12-21
+SMAR,https://www.smartsheet.com/content-center/news/blackstone-and-vista-equity-partners-complete-acquisition-smartsheet,B,2026-12-21
+INFA,https://www.salesforce.com/news/press-releases/2025/05/27/salesforce-signs-definitive-agreement-to-acquire-informatica/,B,2026-12-21
+TDC,https://s206.q4cdn.com/560882062/files/doc_downloads/2026/Teradata-2026-Proxy-Statement.pdf,A,2026-12-21
+DBX,https://www.sec.gov/Archives/edgar/data/1467623/000146762326000020/dbx-20260407.htm,A,2026-12-21
+PRGS,https://www.sec.gov/Archives/edgar/data/876167/000155278126000161/e26037_prgs-def14a.htm,A,2026-12-21
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676123000008/tdc-20221231.htm,A,2026-12-21
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676124000023/tdc-20231231.htm,A,2026-12-21
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000114036126026267/ef20076708_ex10-1.htm,A,2026-12-21
+SMAR,https://www.sec.gov/Archives/edgar/data/1366561/000162828024044846/smartsheetdefm14a1142024.htm,A,2026-12-21
+SOFR,https://fred.stlouisfed.org/series/SOFR,A,2026-12-21
+DGS10,https://fred.stlouisfed.org/series/DGS10,A,2026-12-21
+IRS,https://www.irs.gov/newsroom/questions-and-answers-about-the-limitation-on-the-deduction-for-business-interest-expense,A,2026-12-21
+TDC,https://stockanalysis.com/stocks/tdc/financials/balance-sheet/?p=quarterly,C,2026-12-21T15:47:18.678176+00:00
+TDC,https://stockanalysis.com/stocks/tdc/financials/cash-flow-statement/?p=quarterly,C,2026-12-21T15:47:20.852518+00:00
+TDC,https://dataedo.com/blog/dataedo-9-documentation-of-mongodb-teradata-and-vertica,B,2026-12-21
+TDC,https://www.sqlines.com/case-studies,B,2026-12-21
+PAYC,https://www.sec.gov/Archives/edgar/data/1590955/000119312526140064/d44715ddef14a.htm,A,2026-12-21
+QLYS,https://www.sec.gov/Archives/edgar/data/1107843/000114036126016101/ny20064597x1_def14a.htm,A,2026-12-21
+BOX,https://www.sec.gov/Archives/edgar/data/1372612/000114036126021041/ny20063839x1_def14a.htm,A,2026-12-21
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676122000015/tdc-20220331.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676122000024/tdc-20220630.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676122000037/tdc-20220930.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676123000015/tdc-20230331.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676123000019/tdc-20230630.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676123000025/tdc-20230930.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676124000098/tdc-20240331.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676124000146/tdc-20240630.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676124000162/tdc-20240930.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676125000108/tdc-20250331.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676125000182/tdc-20250630.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000162828025049313/tdc-20250930.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000162828026031053/tdc-20260331.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000162828026053103/tdc-20260630.htm,A,2026-12-22
+TDC,https://www.sec.gov/Archives/edgar/data/816761/000081676125000027/ex42-teradatasecurities.htm,A,2026-12-22
+FTC,https://www.ftc.gov/enforcement/competition-matters/2026/01/new-hsr-thresholds-filing-fees-2026,A,2026-12-22
+TDC,https://investor.teradata.com/news-events/investor-news/news-details/2026/Teradata-Reports-Third-Quarter-2026-Financial-Results/default.aspx,B,2026-12-22
+BOX,https://www.sec.gov/Archives/edgar/data/1372612/000119312526501439/d170280d8k.htm,A,2026-12-22
+PRGS,https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm,B,2026-12-22
+QLYS,https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm,A,2026-12-22
+Instructure,https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure,B,2026-12-22
+Instructure,https://www.instructure.com/en-au/press-release/kkr-and-dragoneer-complete-acquisition-instructure,B,2026-12-22
+PowerSchool,https://www.baincapital.com/news/powerschool-be-acquired-bain-capital-56-billion-transaction,B,2026-12-22
+PowerSchool,https://www.sec.gov/Archives/edgar/data/1835681/000119312524230179/d94063d8k.htm,A,2026-12-22
+WalkMe,https://ir.walkme.com/news-releases/news-release-details/sap-completes-acquisition-walkme/,B,2026-12-22
+WalkMe,https://news.sap.com/2024/09/sap-completes-walkme-acquisition/,B,2026-12-22
+Darktrace,https://www.darktrace.com/news/darktrace-announces-formal-completion-of-its-acquisition-by-thoma-bravo,B,2026-12-22
+Darktrace,https://www.thomabravo.com/press-releases/thoma-bravo-announces-a-cash-offer-to-acquire-cybersecurity-leader-darktrace,B,2026-12-22
+HashiCorp,https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp%2C-creates-comprehensive%2C-end-to-end-hybrid-cloud-platform,B,2026-12-22
+HashiCorp,https://www.sec.gov/Archives/edgar/data/1720671/000119312524117961/d706166ddefa14a.htm,A,2026-12-22
+Model N,https://www.modeln.com/company/news/press-center/model-n-to-be-acquired-by-vista-equity-partners/?trk=public_post_comment-text,B,2026-12-22
+Model N,https://www.sec.gov/Archives/edgar/data/1118417/000119312524170493/d796513dex991.htm,A,2026-12-22
+Everbridge,https://www.everbridge.com/newsroom/article/thoma-bravo-completes-acquisition-of-everbridge/,B,2026-12-22
+Everbridge,https://www.thomabravo.com/press-releases/everbridge-enters-into-amended-merger-agreement-with-thoma-bravo,B,2026-12-22
+Alteryx,https://www.alteryx.com/?p=144514,B,2026-12-22
+Alteryx,https://www.alteryx.com/?p=140860,B,2026-12-22
+Splunk,https://www.sec.gov/Archives/edgar/data/1353283/000110465924035289/tm248979d1_8k.htm,A,2026-12-22
+Splunk,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html?trk=article-ssr-frontend-pulse_little-text-block,B,2026-12-22
+New Relic,https://newrelic.com/press-release/20231108,B,2026-12-22
+New Relic,https://newrelic.com/press-release/20230731,B,2026-12-22
+Software AG,https://www.pressetext.com/news/silver-lake-successfully-completes-voluntary-public-tender-offer-of-software-ag.html,B,2026-12-22
+Software AG,https://investors.softwareag.com/content/dam/investorrelation/pdfs/english/financial-results/2023/annual-report/AR%20Notes%20to%20consolidated%20Report%20SAG%20Annual%20Report%202023%20EN.pdf#page=49,B,2026-12-22
+Teradata,https://www.sec.gov/Archives/edgar/data/816761/000081676126000011/tdc-20260325.htm,A,2026-12-22
+Dropbox,https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/dbx-20261210.htm,A,2026-12-22
+Ownership,https://www.sec.gov/Archives/edgar/data/816761/000201238326003108/xslSCHEDULE_13G_X02/primary_doc.xml,A,2026-12-22
+Ownership,https://www.sec.gov/Archives/edgar/data/816761/000116755726000256/xslSCHEDULE_13G_X02/primary_doc.xml,A,2026-12-22
+PrecedentReview,https://data.fca.org.uk/artefacts/NSM/Portal/NI-000097497/NI-000097497.pdf#page=91,C,2026-12-22
+Instructure,https://www.sec.gov/Archives/edgar/data/1841804/000119312524207161/d886442dprem14c.htm,A,2026-12-22
+Instructure,https://pitchbook.com/news/articles/instructure-launches-lbo-loan-package,C,2026-12-22
+PowerSchool,https://www.sec.gov/Archives/edgar/data/1835681/000119312524202874/d836904dprer14c.htm,A,2026-12-22
+WalkMe,https://www.sec.gov/Archives/edgar/data/1000184/000110465925021471/tm251055d2_ex99-1.htm,A,2026-12-22
+Darktrace,https://data.fca.org.uk/artefacts/NSM/Portal/NI-000097497/NI-000097497.pdf#page=87,C,2026-12-22
+HashiCorp,https://www.sec.gov/Archives/edgar/data/51143/000005114324000021/a1q24-ex99x1.htm,A,2026-12-22
+Model N,https://www.sec.gov/Archives/edgar/data/1118417/000119312524130817/d823552dprem14a.htm,A,2026-12-22
+Everbridge,https://www.sec.gov/Archives/edgar/data/1437352/000119312524073284/d809325ddefm14a.htm,A,2026-12-22
+Everbridge,https://news.bloomberglaw.com/private-equity/thoma-bravo-eyes-900-million-private-loan-for-everbridge-buyout,C,2026-12-22
+Alteryx,https://www.sec.gov/Archives/edgar/data/1689923/000119312524019557/d659085dprem14a.htm,A,2026-12-22
+Alteryx,https://www.davispolk.com/experience/clearlake-capital-insight-2-billion-alteryx-acquisition-financing,C,2026-12-22
+Splunk,https://www.sec.gov/Archives/edgar/data/858877/000085887723000031/csco-20231028.htm,A,2026-12-22
+New Relic,https://www.sec.gov/Archives/edgar/data/1448056/000119312523241385/d484419ddefm14a.htm,A,2026-12-22
+Software AG,https://investors.softwareag.com/content/dam/investorrelation/pdfs/english/financial-results/2023/q1/20230427_sow_en_presentation_q1_2023.pdf.sagdownload.inline.1682533617739.pdf#page=4,C,2026-12-22
+Commercial,https://www.grandviewresearch.com/industry-analysis/data-warehouse-as-a-service-market-report,C,2026-12-22
+Commercial,https://www.irs.gov/instructions/i1120,A,2026-12-22
+Instructure,https://www.sec.gov/Archives/edgar/data/1841804/000095017024017904/inst-20231231.htm,A,2026-12-22
+Instructure,https://www.sec.gov/Archives/edgar/data/1841804/000095017024055639/inst-ex99_1.htm,A,2026-12-22
+PowerSchool,https://www.sec.gov/Archives/edgar/data/1835681/000183568124000016/pwsc-20231231.htm,A,2026-12-22
+PowerSchool,https://www.sec.gov/Archives/edgar/data/1835681/000183568124000068/exhibit991-q124earningsrel.htm,A,2026-12-22
+PowerSchool,https://www.sec.gov/Archives/edgar/data/1835681/000119312524230179/d94063dex991.htm,A,2026-12-22
+WalkMe,https://ir.walkme.com/news-releases/news-release-details/walkme-ltd-announces-fourth-quarter-and-full-year-2023-financial/,B,2026-12-22
+WalkMe,https://ir.walkme.com/news-releases/news-release-details/walkme-ltd-announces-first-quarter-2024-financial-results,B,2026-12-22
+Darktrace,https://data.fca.org.uk/artefacts/NSM/RNS/4890252.html,B,2026-12-22
+Darktrace,https://www.marketscreener.com/quote/stock/DARKTRACE-PLC-122281559/news/Darktrace-shares-rise-as-interim-profit-multiplies-46114213/,B,2026-12-22
+HashiCorp,https://www.sec.gov/Archives/edgar/data/1720671/000162828024012350/hcp-20240131.htm,A,2026-12-22
+Model N,https://www.sec.gov/Archives/edgar/data/1118417/000111841723000209/modn-20230930.htm,A,2026-12-22
+Model N,https://www.sec.gov/Archives/edgar/data/1118417/000111841724000018/modnq12024ex991.htm,A,2026-12-22
+Everbridge,https://www.sec.gov/Archives/edgar/data/1437352/000095017024050007/evbg-20231231.htm,A,2026-12-22
+Alteryx,https://www.sec.gov/Archives/edgar/data/1689923/000168992323000012/ayx-20221231.htm,A,2026-12-22
+Alteryx,https://www.sec.gov/Archives/edgar/data/1689923/000168992323000077/ayx-20230930.htm,A,2026-12-22
+Splunk,https://www.sec.gov/Archives/edgar/data/1353283/000135328323000011/splk-20230131.htm,A,2026-12-22
+Splunk,https://www.sec.gov/Archives/edgar/data/1353283/000135328323000034/splk-20230731.htm,A,2026-12-22
+New Relic,https://www.sec.gov/Archives/edgar/data/1448056/000144805623000033/newr-20230331.htm,A,2026-12-22
+Software AG,https://investors.softwareag.com/content/dam/investorrelation/pdfs/english/financial-results/2022/q4/20230201_sow_en_webcast_q4_2022.pdf#page=13,B,2026-12-22

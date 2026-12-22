@@ -1,0 +1,54 @@
+Terms cell,Control,Value,Unit,Basis
+B2,second,0,USD millions,Illustrative underwriting assumption
+B3,secondRate,12,percentage points,Illustrative underwriting assumption
+B4,mezz,0,USD millions,Illustrative underwriting assumption
+B5,mezzCash,6,percentage points,Illustrative underwriting assumption
+B6,pik,6,percentage points,Illustrative underwriting assumption
+B7,revolver,100,USD millions,Illustrative underwriting assumption
+B8,benchmark,4.17,percentage points,Reference rate assumption
+B9,spread,5,percentage points,Illustrative underwriting assumption
+B10,unusedFee,0.5,percentage points,Illustrative underwriting assumption
+B11,accessible,432,USD millions,Assumes all cash accessible
+B12,interestCap,30,percentage points,Illustrative underwriting assumption
+B13,vesting,100,percentage points,Illustrative underwriting assumption
+B14,ratchet,0,percentage points,Illustrative underwriting assumption
+B15,addYear,0,years,Illustrative underwriting assumption
+B16,targetPrice,60,USD millions,Illustrative underwriting assumption
+B17,targetSales,20,USD millions,Illustrative underwriting assumption
+B18,targetEBITDA,4,USD millions,Illustrative underwriting assumption
+B19,addDebt,20,USD millions,Illustrative underwriting assumption
+B20,incrementalSales,2,USD millions,Illustrative underwriting assumption
+B21,incrementalMargin,50,percentage points,Illustrative underwriting assumption
+B22,savings,1,USD millions,Illustrative underwriting assumption
+B23,integration,4,USD millions,Illustrative underwriting assumption
+B24,netAssets,5,USD millions,Illustrative underwriting assumption
+B25,stepUp,15,USD millions,Illustrative underwriting assumption
+B26,spot,31.98,USD per share,data/2026-12-21/Market.csv TDC
+B27,shares,91.4,million shares,October 23 approximate shares from September 10-Q
+B28,rsu,2.9,million shares,Dilution proxy pending award register
+B29,options,0,million shares,Illustrative underwriting assumption
+B30,strike,20,USD per share,Illustrative underwriting assumption
+B31,performance,0,million shares,Illustrative underwriting assumption
+B32,earned,100,percentage points,Illustrative underwriting assumption
+B33,rollover,0,percentage points,Illustrative underwriting assumption
+B34,uplift,600,USD millions,Illustrative underwriting assumption
+B35,life,10,years,Illustrative underwriting assumption
+B36,fee,2,percentage points,Illustrative underwriting assumption
+B37,debtFee,2,percentage points,Illustrative underwriting assumption
+B38,exitFee,2,percentage points,Illustrative underwriting assumption
+B39,seasonality,100,percentage points,Illustrative underwriting assumption
+B40,domestic,60,percentage points,Illustrative underwriting assumption
+B41,usTax,25,percentage points,Illustrative underwriting assumption
+B42,foreignTax,25,percentage points,Illustrative underwriting assumption
+B43,usLoss,0,USD millions,Illustrative underwriting assumption
+B44,foreignLoss,0,USD millions,Illustrative underwriting assumption
+B45,nolCap,80,percentage points,Illustrative underwriting assumption
+B46,amort,2,percentage points,Illustrative underwriting assumption
+B47,term,5,years,Illustrative underwriting assumption
+B48,strategic,9,multiple,Illustrative underwriting assumption
+B49,secondary,7,multiple,Illustrative underwriting assumption
+B50,ipo,8,multiple,Illustrative underwriting assumption
+B51,strategicWeight,30,percentage points,Illustrative underwriting assumption
+B52,secondaryWeight,50,percentage points,Illustrative underwriting assumption
+B53,ipoWeight,20,percentage points,Illustrative underwriting assumption
+B54,ipoCost,5,percentage points,Illustrative underwriting assumption

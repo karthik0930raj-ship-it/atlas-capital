@@ -1,0 +1,12 @@
+node_modules/
+*.html.tmp
+.env*
+__pycache__/
+~*
+*.inspect.ndjson
+sample.png
+refresh/
+refresh.csv
+test-scenario.*
+test-case.*
+test-slides.pdf
