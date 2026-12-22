@@ -1,6 +1,6 @@
 # ATLAS Capital | Teradata
 
-**[Open the live dashboard](https://karthik0930raj-ship-it.github.io/atlas-capital/)** · No installation required. Edit assumptions in your browser and use Downloads for the published committee materials. Custom Office exports require the local server.
+**[Open the live dashboard](https://karthik0930raj-ship-it.github.io/atlas-capital/)** · No installation required. Edit assumptions in your browser and use Downloads → Export your scenario for a custom Excel workbook, PowerPoint deck, Word memo or PDF memo. All four run in your browser.
 
 [![Verify ATLAS](https://github.com/karthik0930raj-ship-it/atlas-capital/actions/workflows/check.yml/badge.svg)](https://github.com/karthik0930raj-ship-it/atlas-capital/actions/workflows/check.yml)
 
@@ -24,8 +24,9 @@ The standard $10m debt grid supports **$12.63** per share. A [finer $0.1m grid](
 
 ## Run the project
 
-Open index.html for the static dashboard. For live exports use Node 22+, Python 3.11+, npm ci, python -m pip install -r requirements.txt and npm start. Browse to http://127.0.0.1:8088. Run python replay.py to reproduce calculations against saved Excel results. Full desktop checks require Windows, Edge and Office.
+Open index.html for the static dashboard. For local development use Node 22+, Python 3.11+, npm ci, python -m pip install -r requirements.txt and npm start. Browse to http://127.0.0.1:8088. Rebuild the hosted export bundle with npm run build after editing browser.mjs or report.cjs. Run python replay.py to reproduce calculations against saved Excel results. Full desktop checks require Windows, Edge and Office.
 
 This AI-assisted independent educational case has no institutional affiliation. Use the current folder for committee materials. Root-level reports and annual examples preserve the December 18 case. Source redistribution requires review.
+
 
 

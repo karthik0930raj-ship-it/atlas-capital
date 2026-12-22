@@ -5,8 +5,8 @@
 <small>18 DEC 2026 &nbsp; / &nbsp; EDUCATIONAL UNDERWRITING &nbsp; / &nbsp; USD MILLIONS</small>
 <h1>Teradata acquisition review</h1><p id=flag></p><section id=kpis></section>
 <details><summary>Edit operating assumptions and financing</summary><form id=fields></form><button id=reset>Reset both cases</button></details>
-<nav id=tabs></nav><div id=view></div><p><small>The Integrated buyout tab uses the refreshed mark. Other analysis tabs retain the December 18 case. Financing and seller terms are illustrative. Downloads reflect frozen defaults unless labeled live. All transaction gates remain open.</small></p>
-</main><script src=dashboard.js></script><script src=snapshot.js></script><script src=quarter.js></script><script src=stress.js></script><script src=analysis.js></script><script src=standalone.js></script><script src=structures.js></script><script src=research.js></script><script src=workspace.js></script><script src=model.js></script><script src=market.js></script><script src=integrated.js></script><script src=optimize.js></script><script src=quarterUI.js></script><script>
+<nav id=tabs></nav><div id=view></div><p><small>The Integrated buyout tab uses the refreshed mark. Other analysis tabs retain the December 18 case. Financing and seller terms are illustrative. Use Downloads to export your scenario online. All transaction gates remain open.</small></p>
+</main><script src=downloads.js></script><script src=dashboard.js></script><script src=snapshot.js></script><script src=quarter.js></script><script src=stress.js></script><script src=analysis.js></script><script src=standalone.js></script><script src=structures.js></script><script src=research.js></script><script src=workspace.js></script><script src=model.js></script><script src=market.js></script><script src=integrated.js></script><script src=optimize.js></script><script src=quarterUI.js></script><script>
 let a={...defaults,...JSON.parse(localStorage.atlas||'{}')},active=15
 let names=['Committee','Screen','History','Forecast','Financing','Stress','Bid grid','Sensitivities','Downloads','Structures','Filed results','Valuation','Risks','Sources','Review','Integrated buyout']
 const fmt=v=>typeof v==='number'?Number.isFinite(v)?v.toLocaleString('en-US',{maximumFractionDigits:2,minimumFractionDigits:2}):'—':v
@@ -37,9 +37,11 @@ table([['Closing','USD m'],...['ev','fees','uses','common','roll','sponsor','goo
 table([['Debt','Max price'],...o.grid.map(t=>[t.debt,t.price])]),
 active===7?analysis(a,table):"", 
 ['current/Atlas.xlsx','current/Recommendation.pdf','current/Memo.pdf','current/Memo.docx','current/Committee.pptx','current/Committee.pdf','FineVerification.csv','QuarterVerification.csv','GridVerification.csv','AxisVerification.csv','Atlas.xlsx','Recommendation.pdf','Memo.pdf','Memo.docx','Evidence.md','Verification.csv','ValuationChecks.csv','Memo.md','Committee.pptx','Committee.pdf','SOURCE_REGISTER.csv','VALIDATION_REPORT.md'].map(f=>'<p><a href="'+f+'">'+f+'</a></p>').join('')+'<button id=live>Download live model JSON</button>'][active]
-if(active===8&&location.protocol==='http:')view.insertAdjacentHTML('beforeend','<h2>Live exports</h2>'+reportLinks())
+if(active===8&&location.protocol!=='file:')view.insertAdjacentHTML('afterbegin',exportPanel())
+if(active===8&&location.protocol==='http:'&&location.hostname==='127.0.0.1')view.insertAdjacentHTML('beforeend','<h2>Live exports</h2>'+reportLinks())
 if(active===8)live.onclick=()=>{let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify({a,b,s,o,opts,current,combined:quarterlyCase(a,current),grid:optimizeQuarterly(a,current)},null,2)]));link.download='scenario.json';link.click()}
 }draw()</script><script src=scenarios.js></script></html>
+
 
 
 
