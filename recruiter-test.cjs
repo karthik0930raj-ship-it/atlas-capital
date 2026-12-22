@@ -18,6 +18,15 @@ try{
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
  }
  }
+ await tabs.nth(2).click()
+ assert((await p.innerText('#trial')).includes('3.36%'))
+ await p.click('#applyTrial')
+ assert((await p.innerText('#kpis')).includes('3.36%'))
+ await p.reload()
+ assert((await p.innerText('#kpis')).includes('3.36%'))
+ await p.locator('summary').first().click()
+ await p.click('#reset')
+ await p.locator('summary').first().click()
  await tabs.nth(0).click()
  await p.locator('summary').first().click()
  await p.fill('[name=premium]','10');await p.keyboard.press('Tab')

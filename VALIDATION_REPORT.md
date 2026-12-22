@@ -1,3 +1,7 @@
+# Commercial sensitivity checks
+
+[CommercialChecks.csv](CommercialChecks.csv) covers 35 increments across the slider. Python reconstructs the recurring sales mix from four historical quarters and calculates the EBITDA effect, exit EV, MOIC and annual return independently of the browser implementation. The 140 comparisons use absolute tolerance 0.000001. Both models use the same public inputs and illustrative pass-through assumption.
+
 # Recruiter dashboard checks
 
 [Independent calculations](InvestmentChecks.csv) derive the required common proceeds algebraically from the default 10% incentive pool and five-year return target. The Python debt schedule tests growth and margin thresholds on both sides, separately from JavaScript. These nine comparisons supplement the count below. The entry cap applies to all primary scenarios. Reverse multiple and EBITDA are diagnostic requirements with exit balance sheet held constant. Growth and margin tests recompute quarterly cash flows using a single-variable search and assume a monotone crossing. A blank indicates no bounded solution or an invalid denominator. The illustrative 100-day allocation and probabilities are sponsor hypotheses.

@@ -24,6 +24,10 @@ The standard $10m debt grid supports **$12.63** per share. A [finer $0.1m grid](
 
 ![Local investment committee screen](dashboard.png)
 
+## Try the investment decision
+
+Open **Business** and move recurring gross margin from −170 to +170 basis points. Apply the tested margin to update the live deal and exports. A full recovery raises the default IRR to only 3.36%. [Commercial analysis](Commercial.md) explains why the $67m cloud ARR increase coexists with an $11m fall in recurring gross profit.
+
 ## What would justify the offer?
 
 The model attributes $545.69m of enterprise value to improved operations and loses $854.87m to multiple contraction. At fixed exit cash and debt, meeting the hurdle requires 21.35× EBITDA versus a 10.19× entry cap. Alternatively, growth alone would have to reach 21.86% annually in the recomputed base case. See [independent checks](InvestmentChecks.csv).

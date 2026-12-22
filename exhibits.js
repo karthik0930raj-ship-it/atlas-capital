@@ -27,7 +27,7 @@ function business(){
  const initiatives=[['1–30','CRO','Protect renewals','Retained ARR',25,2,70,'Price erosion'],['1–30','CFO','Validate offshore cash','Cash cleared',0,1,80,'Withholding'],['31–60','CTO','Reduce compute costs','Cost per query',35,4,60,'Latency'],['31–60','Sales','Improve conversion','Gross profit per rep',20,3,50,'Churn'],['61–100','COO','Cut overhead','SG&A / revenue',20,2,75,'Service gaps']]
  const bp=initiatives.reduce((t,r)=>t+r[4]*r[6]/100,0)
  const z=quarterlyCase({...a,marginGain:a.marginGain*bp/100},current)
- return '<h2>How much cloud growth is new demand?</h2>'+chart([['Prior ARR',1490],['Public cloud',67],['Other ARR',-45]],true).replace('Sponsor proceeds','Current ARR')+'<p>Cloud ARR rose from $633m to $700m while other ARR fell to $812m. A migration can raise cloud ARR without adding a customer. A 3% cloud price cut would absorb $21m of the $22m total increase. Q3 recurring revenue was $359m of $399m. Revenue and ARR measure different periods.</p><h2>Competitive diligence</h2>'+table([['Alternative','Challenge','Evidence required'],...[
+ return '<h2>Competitive diligence</h2>'+table([['Alternative','Challenge','Evidence required'],...[
  ['Snowflake','www.snowflake.com/en/pricing/','Consumption pricing','Credits per matched workload'],
  ['Databricks','www.databricks.com/product/pricing','Combined AI and data workflows','Cost including inference and support'],
  ['Amazon Redshift','aws.amazon.com/redshift/pricing/','AWS purchasing leverage','Net price after commitments'],

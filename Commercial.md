@@ -5,6 +5,33 @@
 
 Reject an offer at a premium. Investors already pay for a recovery. The reference offer requires $3,304m from the sponsor without an insider contribution. At $31.98, even buying shares without a premium costs over twice the whole-cent underwriting limit. The investment committee should not spend process fees unless renewal economics or the price change substantially.
 
+## Where growth disappears
+
+The [September 2026 10-Q](https://www.sec.gov/Archives/edgar/data/816761/000162828026071377/tdc-20260930.htm) breaks the contract base into three parts. Migration and erosion both affect the legacy categories. Demand from existing accounts cannot be separated from new customer wins using these totals.
+
+|ARR, USD millions|September 2025|September 2026|Change|
+|---|---:|---:|---:|
+|Public cloud|633|700|+67|
+|Subscription|765|744|−21|
+|Maintenance and upgrade rights|92|68|−24|
+|Total|1,490|1,512|+22|
+
+The smallest category accounts for $24m of the $45m contraction outside public cloud. Prioritize maintenance renewals. Request contract-level opening balances, currency, upgrade entitlements and migration IDs. Pair every cancellation with the replacement contract, then measure twelve months of realized gross profit after migration credits, concurrent hosting and support. Reject expansion credit where lower unit pricing merely shifts spend between products.
+
+Recurring gross profit fell from $250m to $239m. Applying the prior gross margin to the $7m revenue decline explains $4.78m. The remaining $6.22m reflects margin change. Total gross profit fell $15m, with the remaining $4m in perpetual, hardware and other. Operating cost reductions of $8m softened the decline in operating income to $7m. These aggregates cannot isolate the standalone economics of cloud customers.
+
+## Testing a recovery
+
+The Business tab tests incremental recurring margin moves against the selected EBITDA plan. Each 100 bp translates to 88.95 bp at the trailing recurring mix. A 170 bp recovery on $1,489m represents $25.31m of potential annual gross profit before growth. The illustrative upside assumes no incremental operating costs and phases benefits over three years. It may overlap the existing savings plan. Treat it as an upper sensitivity and require contract evidence before adopting it.
+
+|Default sensitivity|Exit EV ($m)|Sponsor IRR|
+|---|---:|---:|
+|Further 170 bp deterioration|2,900.88|0.28%|
+|Original case|3,124.46|1.86%|
+|170 bp recovery|3,348.04|3.36%|
+
+Even full recovery leaves a 16.64 percentage point gap to the hurdle. Do not pay for cloud mix alone. Reopen only with a price reset and evidence of incremental cash conversion. See [all margin tests](CommercialChecks.csv).
+
 ## Customer economics and market size
 
 Teradata reported $359m recurring sales on $399m of Q3 revenue, including $55m of subscription licenses and $304m of recurring services and other revenue. Recurring sales fell $7m versus Q3 2025. Over the four latest quarters $1,489m of $1,674m was recurring, or 88.95%. ReportedQuarterly.csv traces each source. These figures measure recognized revenue, while ARR is a point-in-time contract metric. They are not interchangeable.
