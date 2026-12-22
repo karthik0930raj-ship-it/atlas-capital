@@ -1,5 +1,7 @@
 # ATLAS Capital | Teradata
 
+[Karthik Raj](https://github.com/karthik0930raj-ship-it) · Private equity case study
+
 **[Open the live dashboard](https://karthik0930raj-ship-it.github.io/atlas-capital/)** · No installation required. Edit assumptions in your browser and use Downloads → Export your scenario for a custom Excel workbook, PowerPoint deck, Word memo or PDF memo. All four run in your browser.
 
 [![Verify ATLAS](https://github.com/karthik0930raj-ship-it/atlas-capital/actions/workflows/check.yml/badge.svg)](https://github.com/karthik0930raj-ship-it/atlas-capital/actions/workflows/check.yml)
@@ -21,6 +23,12 @@
 The standard $10m debt grid supports **$12.63** per share. A [finer $0.1m grid](FineVerification.csv) supports **$12.64** with $820.2m of senior debt. At that bid, 20.0023% base IRR and 1.00003× stress recovery leave almost no margin for error. No financing, rollover or offer is committed. The [December 18 standalone DCF](Evidence.md) is a separate valuation reference. See [commercial evidence](Commercial.md) and [model definitions](MODEL_METHODOLOGY.md).
 
 ![Local investment committee screen](dashboard.png)
+
+## What would justify the offer?
+
+The model attributes $545.69m of enterprise value to improved operations and loses $854.87m to multiple contraction. At fixed exit cash and debt, meeting the hurdle requires 21.35× EBITDA versus a 10.19× entry cap. Alternatively, growth alone would have to reach 21.86% annually in the recomputed base case. See [independent checks](InvestmentChecks.csv).
+
+Follow Overview → Business → Returns to review the decision, first 100 days, equity waterfall and reverse underwriting. The historical annual comparison is under Downloads. The original workbook retains that case for reproducibility.
 
 ## Run the project
 

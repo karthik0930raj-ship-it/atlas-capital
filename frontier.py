@@ -6,16 +6,16 @@ data=next(x[1:] for x in json.load(open('data/qcash-flow-statement.json')) if x[
 med=[statistics.median(int(x) for x in data[i:i+12:4]) for i in (6,5,4,3)]
 season=[sum(med)/4-m for m in med]
 assert season==[63,24,15,-102]
-def operate(d,j,m,stress):
+def operate(d,j,m,stress,growth=2,gain=1):
  balances=[d*(1-j-m),d*j,d*m]
  cash=432
  principal=balances[0]
  carry=0
- g=.95 if stress else 1.02
+ g=.95 if stress else 1+growth/100
  service=[];operating=[]
  for t in range(1,6):
   volume=g**t
-  profit=337*volume+1674*volume*(-.03 if stress else min(t,3)/300)-(12 if t==1 and not stress else 0)
+  profit=337*volume+1674*volume*(-.03 if stress else gain*min(t,3)/300)-(12 if t==1 and not stress else 0)
   for weight,shift in zip([444,410,399,421],season):
    if sum(balances)>=profit*4:return
    coupon=(balances[0]*.09+balances[1]*.12+balances[2]*.06+.5)/4

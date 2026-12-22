@@ -3,7 +3,7 @@ import os,sys,subprocess,json,csv
 from pathlib import Path
 os.chdir(Path(__file__).resolve().parent)
 if not __debug__:raise RuntimeError('Do not disable Python assertions')
-for file in ['offline.py','independent.py','valuation_check.py','axis-test.cjs','compare_quarters.py','integrity.py','evidence_test.py','release_check.py']:
+for file in ['offline.py','independent.py','valuation_check.py','axis-test.cjs','compare_quarters.py','integrity.py','evidence_test.py','release_check.py','investment_check.py']:
  subprocess.run([sys.executable if file.endswith('.py') else 'node',file],check=True)
 from pptx import Presentation
 from docx import Document

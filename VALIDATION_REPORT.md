@@ -1,3 +1,7 @@
+# Recruiter dashboard checks
+
+[Independent calculations](InvestmentChecks.csv) derive the required common proceeds algebraically from the default 10% incentive pool and five-year return target. The Python debt schedule tests growth and margin thresholds on both sides, separately from JavaScript. These nine comparisons supplement the count below. The entry cap applies to all primary scenarios. Reverse multiple and EBITDA are diagnostic requirements with exit balance sheet held constant. Growth and margin tests recompute quarterly cash flows using a single-variable search and assume a monotone crossing. A blank indicates no bounded solution or an invalid denominator. The illustrative 100-day allocation and probabilities are sponsor hypotheses.
+
 # Quarterly decision verification | December 22, 2026
 
 **25,453 numerical comparisons passed**, plus separate financing tests. These are independent calculation paths produced by the same assistant. They cannot validate private assumptions or replace an external professional review.

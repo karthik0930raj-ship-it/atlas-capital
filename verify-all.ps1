@@ -26,3 +26,4 @@ Invoke-AtlasTest $py 'evidence_test.py'
 Invoke-AtlasTest $py 'release_check.py'
 ./guard-test.ps1
 ./check-deck.ps1
+Invoke-AtlasTest $py 'investment_check.py'
