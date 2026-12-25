@@ -2,7 +2,7 @@
 
 # Committee cross-examination
 
-The first fifteen objections and responses appear in INTERVIEW_GUIDE.md under Committee objections.
+See the [historical annual practice guide](https://github.com/karthik0930raj-ship-it/atlas-capital/blob/d180b2c/INTERVIEW_GUIDE.md) for the original questions and the [current review](IC_REVIEW.md) for the quarterly case.
 
 16. Does paying off leases create savings? The model settles 96 and retains assets. Verify transfer rights before recognizing any benefit.
 17. Is vendor EBIT GAAP? Filed LTM EBIT is 120 compared with vendor 243. Use FilingBridge.

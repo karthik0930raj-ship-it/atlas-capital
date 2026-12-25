@@ -11,7 +11,7 @@
       "Investment committee decision",
       "Reject",
       "Economic screen",
-      "The offer is $39.98. Base IRR is 1.86% and downside recovery is 0.45x. Do not commit capital on these terms. Ownership, awards and lender terms remain open.",
+      "The offer is $39.98. Base IRR is 1.86% and downside recovery is 0.45x. Do not commit capital on these terms. At zero premium, base IRR is 6.85%. Verify awards and lender terms.",
       "QExit"
     ],
     [
@@ -53,7 +53,7 @@
       "Residual customer risk",
       "$45m",
       "Other ARR decline",
-      "Another $45m loss would require 6.4% cloud growth to keep aggregate ARR flat. Examine large renewals for price resets, cancellation rights and implementation delays.",
+      "The $67m cloud gain left $22m of net ARR growth. Match legacy cancellations to replacement contracts. Give no credit for higher billings without retained gross profit after credits and hosting.",
       "ARR bridge"
     ],
     [
@@ -88,7 +88,7 @@
       "Operating case",
       "2.00%",
       "Annual revenue growth",
-      "The margin change reaches 1.00 points over three years. Capital investment absorbs 5.00% of sales. The seasonal cash profile uses centered median working capital flows for 2023 to 2025.",
+      "Margin changes by 1.00 points over three years. Investment takes 5.00% of sales. With flat sales and no margin gain, base IRR is -1.08%. Q3 recurring profit fell despite cloud growth.",
       "QBase"
     ],
     [
@@ -116,7 +116,7 @@
       "Transaction evidence",
       "5.8x",
       "Median forward revenue multiple",
-      "Eleven transactions range from 2.6x to 9.9x forward revenue. Alteryx received a 59% premium to an unaffected close. Other deals use different dates and volume-weighted benchmarks.",
+      "The 11 deals use different price dates and growth profiles. Their revenue multiples do not justify the offer. The selected premium is a negotiation test. No seller indication is available.",
       "Precedents and Transactions.csv"
     ],
     [
@@ -151,14 +151,14 @@
       "Operational investment",
       "Organic",
       "Add-on selection",
-      "The main plan spends $12m in year one. No add-on is funded. Release savings only after renewal and cost tests.",
+      "Base spends $12m in year one. Stress assumes cancellation. No add-on is funded. Gate spend on retained gross profit.",
       "Terms and QBase"
     ],
     [
       "Sponsor and management proceeds",
       "1.10x",
       "Sponsor multiple",
-      "Base sale EV equals $3124.46m. After debt, fees and reserve, common proceeds are $3659.35m. Management earns $35.53m of incentives and $0.00m on rollover.",
+      "Common proceeds are $3659.35m. Management earns $35.53m in incentives and $0.00m on rollover. Awards can pay below the sponsor hurdle. Negotiate a return gate.",
       "QExit"
     ],
     [
@@ -186,14 +186,14 @@
       "Approval gates",
       "$432.00m",
       "Cash assumed accessible",
-      "Only $19m was held domestically at the filing date. Verify cross-border cash access, grants and consent rights. A lender certificate and a complete customer renewal ledger are outstanding.",
+      "Only $19m was domestic. Opening liquidity requires $131.00m from abroad or new funding. Obtain treasury confirmations before relying on cash sweeps.",
       "September 2026 filing"
     ],
     [
       "Final recommendation",
       "Reject",
       "Committee disposition",
-      "The annual comparison uses December 18. This quarterly case uses the selected price and financing terms. Reopen after customer diligence, verified ownership and committed debt. No bid has been authorized.",
+      "Entry is 10.19x. The exit cap falls with the bid. Treat grid prices as policy limits. Require a credible price, renewal evidence and committed debt before authorizing diligence.",
       "Committee review"
     ]
   ],

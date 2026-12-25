@@ -1,140 +1,53 @@
-# Current case briefing
+# Defending ATLAS | Five-year quarterly case
 
-I would decline the acquisition. At $39.975 per share the five-year sponsor IRR is 1.86% and downside MOIC is 0.454×. Cash access and the conversion of legacy revenue into cloud renewals are the first diligence questions. The winning capital structure supports $12.63 per share on the $10m debt grid and $12.64 at $820.2m under finer testing. The downside barely preserves principal even there.
+Use the December 21 pricing snapshot throughout. The earlier annual practice model uses a different date, financing and holding period. Keep it out of this pitch.
 
-**Why not maximize borrowing?** Debt capacity is a lender test. Higher interest and PIK can reduce what the sponsor pays even when liquidity passes. A 20% mezzanine mix supports $1,080m on credit tests yet its best price is only $12.1591.
+## Start with the decision
 
-**Why did the answer change?** The primary case updates the price from $33.07 to $31.98, includes an award proxy, drops assumed rollover and models cash seasonally. The old $800m solution and 1.73% return are historical. Use [current checks](VALIDATION_REPORT.md) for the revised decision.
+> I evaluated a hypothetical take-private of Teradata. Cloud ARR rose $67 million, but the rest of ARR fell $45 million and recurring gross profit fell $11 million. At a 25% premium, even a recovery produces only 1.86% annual sponsor returns. I challenged my own exit assumption. Allowing higher exit multiples raised the bid ceiling by $8 a share, but it still fell well below the market price. I would pass.
 
-## Annual practice material
+## Rebuild the deal on paper
 
-# Teradata interview guide
+All dollar figures below are millions except per share. Work from unrounded figures.
 
-**30 seconds.** I screened six software companies and underwrote Teradata because its balance sheet and 8x entry multiple looked financeable. After stripping out a settlement and modeling migration pressure, I rejected a premium buyout. The gap between a $12.64 sponsor ceiling and a $33.07 close was too large.
+1. **Earnings.** Trailing operating profit of 120 plus D&A of 96 plus the litigation expense of 121 gives 337. The settlement gain was outside EBIT. Remove the 326 cash benefit separately from 758 of operating cash flow. The resulting 432 happens to equal balance sheet cash.
+2. **Price.** 31.98 × 1.25 = 39.975. Multiply by 91.4 basic shares plus a 2.9 award proxy to get 3,769.64 of consideration. Add 96 of lease obligations and subtract 432 of cash to get 3,433.64 EV, or 10.19×. The award proxy needs the actual grant ledger.
+3. **Funding.** Pay 3,769.64 for equity, 96 to settle leases, 75.39 transaction fees and 13 financing fees. The 3,954.04 total is funded with 650 debt and 3,304.04 sponsor equity. No management rollover. Retain acquired cash. Gross funding and the EV bridge answer different questions.
+4. **Operations.** Grow 1,674 of trailing sales by 2% annually. Apply the trailing margin plus a one-point improvement phased over three years. Expense 12 in year one. Year five EBITDA is roughly 391. Deduct investment, seasonal working capital, cash taxes and debt service before sweeping surplus. Keep a 150 cash floor.
+5. **Exit.** Multiply trailing EBITDA by 8, deduct 2% sale costs and debt, then add accessible cash above the reserve. Common proceeds are 3,659.35. Deduct 35.53 of incentives to reach 3,623.82. Divide by 3,304.04 for 1.0968×. Raise to one-fifth and subtract one for 1.86%. Additional equity calls require dated cash flows.
 
-**60 seconds.** Add the central evidence. Cloud ARR grew $67m but the rest declined $45m. A $326m settlement distorted cash flow. At a 25% premium our $650m loan and $3.2bn equity check generate 1.73% annually. Downside leaves 45 cents per dollar. Even at 10x exit the return is only 5.35%.
+## Expect interruptions
 
-**Three minutes.** Spend a minute on slides 5–8 explaining the lower multiple and migration arithmetic. Use slide 12 to reconcile cash, then contrast the DCF with the reference ask. Finish on slide 25 with lost equity and the need for a price reset.
+**Why Teradata if you cannot buy it?** It lets me test whether recurring contracts and low existing borrowing create a financeable deal. I would stop here and screen the next company. Rejecting an unrealistically expensive asset is easier than finding a viable investment.
 
-**Five minutes.** Add two minutes on slides 19–23. Trace the lease payoff, foreign cash, rollover, first-year service and year-five exit. Separate the credit limit from the smaller debt amount supporting a viable bid.
+**Why 25%?** A hypothetical negotiation sensitivity. We have no seller indication. The 11 precedents mix unaffected dates and VWAPs. At zero premium the case still generates just 6.85%.
 
-**Ten minutes.** Spend two minutes each in FilingBridge, Deal, Base, Stress and Solver. Explain why legal fees are removed once, why cash remains on the balance sheet, why book amortization adds no tax benefit, why debt service can pass with sponsor losses and why a lower bid also reduces the modeled exit multiple.
+**Why assume growth after declining sales?** The 2% base is a recovery test. Total ARR grew about 1.5% and quarterly recurring profit fell. I would start with flat operations until customers demonstrate durable expansion. That sensitivity earns −1.08%.
 
-## Technical questions
+**Could the cloud business be much better than the aggregate?** Yes. Match customer IDs across legacy and cloud products. Compare twelve-month spend and gross profit after credits, dual hosting and service costs. Public figures cannot separate expansions from migrations or establish net retention.
 
-1. How is LTM built? Add current nine months to FY25 and subtract prior nine months.
-2. What is LTM sales? 1663 + 1253 − 1242 = 1674.
-3. What is reported EBIT? 205 + 66 − 151 = 120.
-4. Why normalize? SAP fees reduced operating profit by 121.
-5. Which D&A? 90 + 73 − 67 = 96 in the filing bridge.
-6. What EBITDA results? 120 + 121 + 96 = 337.
-7. Why exclude settlement cash? It cannot service loans repeatedly.
-8. What is CFO? 305 + 598 − 145 = 758.
-9. How is vendor FCF calculated? Deduct 25 capex from 758.
-10. Why charge SBC? Ongoing staff compensation costs the buyer.
-11. What is the adjusted proxy? 733 − 326 − 125 = 282.
-12. What is market capitalization? 33.07 times 91.4 million.
-13. What is EV? Equity plus 96 assumed obligations less 432 cash.
-14. Why retain cash? Most is overseas.
-15. What is the purchase price? 1.25 times the close.
-16. What funds closing? Loan, rollover and sponsor cash.
-17. How is rollover sized? Three percent of equity consideration.
-18. Does rollover reduce EV? No, it replaces sponsor capital.
-19. How do fees affect equity? Expensing both fees reduces opening book capital.
-20. What is identifiable book value? 613 less 397 old goodwill.
-21. What creates the DTL? 25% of 600 intangible step-up.
-22. How is goodwill calculated? Consideration less 666 adjusted net assets.
-23. Why no cash tax benefit? The assumed stock deal gives no tax basis uplift.
-24. How much annual amortization? 60 over ten years.
-25. How is investment sized? Five percent of sales.
-26. How is NWC modeled? Five percent of incremental sales.
-27. What happens on contraction? The simplified model releases working capital.
-28. Why use opening debt? Avoid average-interest circularity.
-29. First interest payment? 9% of 650 equals 58.5.
-30. Mandatory repayment? Two percent of original principal capped by the balance.
-31. What is swept? Positive post-interest cash after mandatory service.
-32. How is DSCR measured? Cash before interest divided by interest plus scheduled principal.
-33. How is leverage measured? Opening gross debt over current EBITDA.
-34. What is enterprise exit value? EBITDA times the lesser of entry and exit turns.
-35. What are sale fees? Two percent of exit EV.
-36. What cash distributes? Ending cash above 150.
-37. Who receives incentives? Management receives 10% above common cost.
-38. What happens below cost? The incentive is zero.
-39. How does rollover share losses? It participates pro rata in residual common.
-40. How is MOIC computed? Sponsor proceeds divided by invested sponsor cash.
-41. Why use a fifth root? No interim distributions and five equal years.
-42. When use XIRR? With irregular dated investments or dividends.
-43. What is FCFF? After-tax operating profit plus D&A less investment and working capital.
-44. Why omit loan interest? DCF values operations independently.
-45. How is terminal value derived? Year eight FCFF over WACC less growth.
-46. What if WACC equals growth? The perpetuity is undefined.
-47. What binds at the ceiling? Downside recovery of 1x.
-48. Why vary debt? Interest consumes some leverage benefit.
-49. Why is the ceiling approximate? Debt moves in $10m steps.
-50. How is the result checked? Excel inverts payoff constraints and JavaScript searches prices.
+**Why 8× and 6×?** They are stressable underwriting assumptions. The weak transaction EBITDA sample cannot establish precise exit prices. At the original price, even keeping 10.19× only earns 5.79%. At fixed exit cash and debt the required multiple is 21.35×.
 
-## Commercial questions
+**Is $12.64 a fair valuation?** No. At that price the no-expansion rule forces both paths to exit at 2.54×. Removing the cap while holding 8× and 6× exits yields $20.65 at $784.7m senior debt. That permits expansion. Both ceilings depend on full cash availability.
 
-1. Is 11% cloud growth organic? Migration attribution is unavailable.
-2. How large is residual ARR? $812m.
-3. How much residual ARR disappeared? $45m year over year.
-4. Does that prove churn? Conversions can also explain it.
-5. How much cloud growth offsets another $45m loss? About 6.4%.
-6. How to test pricing? Match renewed contracts at constant usage.
-7. Which costs matter? Compute, support and storage per workload.
-8. What protects incumbency? Migration cost and governance.
-9. How could AI hurt? Lower translation costs.
-10. How could AI help? More analytical workloads.
-11. What proves AI monetization? Paid usage after pilots.
-12. How to assess win rates? Audit lost and won CRM records.
-13. Why examine distributors? Duplicate bookings may inflate pipeline.
-14. Which customer data matters? Renewal cohorts by product and tenure.
-15. Why compare gross retention? Expansion can hide losses.
-16. How to estimate market size? Validate workloads times account spend.
-17. What is the main pricing risk? Workload relocation after a reset.
-18. What would stop cost cuts? SLA breaches.
-19. What would validate savings? Lower invoice cost at constant usage.
-20. Why ask for forecast vintages? Measure bias against actuals.
-21. Why pass on Box? High standardized entry multiple.
-22. Why defer Progress? Existing leverage.
-23. Why question Dropbox? Upcoming integration and control risk.
-24. Why pass on Qualys? Strong economics command a high multiple.
-25. Why defer Paycom? Higher entry price and client-funds complexity.
+**Why not borrow to capacity?** At $990m of senior borrowing the stress DSCR approaches 1.51× and annual base return falls to 1.38%. Additional expensive debt erodes cash available to equity. The original line also has a change-of-control default provision.
 
-## Committee objections
+**What breaks first?** Domestic cash alone fails opening liquidity. With $150m available and simultaneous operating, reinvestment and interest shocks, service coverage fails in Q4. A 0.070× modeled recovery assumes the business continues after breach. I cannot claim that lenders would permit this.
 
-1. Why not pay spot? Spot still exceeds the sponsor ceiling.
-2. Why not use all cash? $413m was overseas.
-3. Is 25% necessary? It is only a seller scenario.
-4. Why not borrow more? Debt capacity exceeds optimal bid leverage.
-5. Can we refinance? No new commitment is evidenced.
-6. Can we sell at 10x? Even then IRR is 5.35%.
-7. Why not count legal proceeds? They are nonrecurring.
-8. Are the earnings real? Reconcile the $121m fee separately.
-9. Can we cut compensation? Retention could suffer.
-10. Is a strategic sale certain? No interest has been verified.
-11. Is cloud expansion enough? Net annual ARR increased just $22m.
-12. Is the downside protected? Reference recovery falls to 0.45x.
-13. Is liquidity proven? Annual coverage misses seasonal troughs.
-14. Is the vote attainable? Beneficial holdings remain unresolved.
-15. What changes the vote? Lower consideration, verified cohorts and committed funding.
+**Would management accept the structure?** Unknown. Existing awards and new incentives are separate. The pool pays 10% above invested capital and thus rewards a 1.86% sponsor IRR. I would seek a performance tranche tied to returns and retained customer profit. Removing the pool completely only raises IRR to 2.06%.
 
-## Modeling challenges
+**How would you spend $12m?** Start with $2m to meter cloud workloads. Gate $4m of capacity changes on service quality and $6m of renewal pilots on retained gross profit. Target 35 and 65 bp respectively. These are planned improvements, with no realized savings claimed.
 
-1. Reconcile vendor EBIT. Compare standardized operating classifications to the filing bridge.
-2. Prevent double counting SAP. Adjust cash and earnings independently.
-3. Stress foreign cash. Remove inaccessible cash from exit distributions.
-4. Handle a negative exit. Floor proceeds at zero and flag default.
-5. Avoid overpayment of debt. Cap repayment at opening principal.
-6. Test management dilution. Compare zero pool to 10% of positive gains.
-7. Test a constrained exit. Lower price and check the entry multiple cap.
-8. Find the maximum bid. Solve both scenario bounds at each permitted debt level.
-9. Check funding. Subtract rollover and debt from uses before sizing sponsor equity.
-10. Verify balances. Roll fixed assets and equity independently and test the residual.
+**What did the review fix?** The quarterly model deferred financing fees against debt and removed the operating lease right under the assumed termination. This increased opening equity by 13 and goodwill by 7. Neither changed sponsor cash returns. The [audit](AUDIT.md) records the limits.
 
-## Recruiting copy
+**What was your actual contribution?** Explain exactly which assumptions you selected, what AI generated and what you personally checked. Demonstrate one Excel formula and one judgment without the dashboard. A separate Python implementation checks calculation consistency. It cannot verify private financing or customer behavior.
 
-- Built a six-company screen and integrated seven-year Teradata buyout case with a two-scenario bid ceiling.
-- Reconciled normalized EBITDA to public filings and tested the purchase price independently in desktop Excel.
+## Five-minute drill
 
-LinkedIn project description — Independent educational study of a hypothetical Teradata buyout. Built an editable model and browser dashboard to examine how one-time cash flows, migration economics and downside requirements change sponsor pricing.
+- Minute 1 — State the decision and the strongest contrary argument.
+- Minute 2 — Reconstruct consideration and the sponsor check.
+- Minute 3 — Trace QBase M2, O2 and AA2 for interest, deductibility and the sweep. Explain the liquidity reserve.
+- Minute 4 — Recalculate QExit B11 and B14, then explain the $20.65 counterfactual.
+- Minute 5 — Identify the first downside failure and the evidence needed to reopen the case.
+
+[Committee objections](IC_REVIEW.md) · [Test results](IC_tests.csv) · [Model](current/Atlas.xlsx) · [Résumé language](RESUME.md)

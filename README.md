@@ -1,44 +1,41 @@
-# ATLAS Capital | Teradata
+# ATLAS Capital | Would you take Teradata private?
 
-[Karthik Raj](https://github.com/karthik0930raj-ship-it) · Private equity case study
+**Karthik Raj** · Independent, AI-assisted private equity case study · December 21, 2026 pricing snapshot
 
-**[Open the live dashboard](https://karthik0930raj-ship-it.github.io/atlas-capital/)** · No installation required. Edit assumptions in your browser and use Downloads → Export your scenario for a custom Excel workbook, PowerPoint deck, Word memo or PDF memo. All four run in your browser.
+[Live dashboard](https://karthik0930raj-ship-it.github.io/atlas-capital/) · [One-page decision](current/Recommendation.pdf) · [Excel model](current/Atlas.xlsx) · [IC memo](current/Memo.pdf) · [Pitchbook](current/Committee.pdf)
+
+**Pass at $39.975 per share.** The five-year sponsor case earns **1.86% IRR** against a 20% target. The downside returns **45 cents per dollar**. Even a purchase at the $31.98 reference close with no premium earns only 6.85%.
+
+## The investment question
+
+Does cloud growth represent profitable new demand or a shift away from existing products? Cloud ARR rose $67m, but subscription and maintenance ARR fell $45m. Quarterly recurring gross profit fell $11m. I would require matched customer contracts and hosting costs before underwriting a recovery. [Commercial evidence](Commercial.md)
+
+|What changes the decision?|Result|
+|---|---:|
+|Offer with 2% annual growth and 100 bp margin expansion|1.86% IRR|
+|Flat sales and margins with implementation costs|−1.08% IRR|
+|Exit at the 10.19× acquisition multiple|5.79% IRR|
+|Senior bid ceiling with exit capped at entry|$12.64/share|
+|Senior bid ceiling allowing 8× base and 6× stress exits|$20.65/share|
+
+The exit cap mechanically penalizes lower bids. Relaxing it raises the ceiling by $8.01, but leaves the sponsor well below the reference quote. These are sponsor constraints, not fair value estimates. [Committee challenge](IC_REVIEW.md) · [15 scenario tests](IC_tests.csv)
+
+## Review in three minutes
+
+1. Read the decision and inspect the [ARR and earnings bridge](Commercial.md).
+2. Open **Integrated buyout** on the dashboard. Reduce accessible cash from $432m to $150m and test the funding plan. The incumbent facility requires consent or replacement.
+3. Trace **Terms → CloseQ → QBase / QStress → QExit** in Excel. Inspect the incentive payment even when the sponsor misses its hurdle. [Walkthrough](RECRUITER.md)
+
+[Editable slides](current/Committee.pptx) · [Word memo](current/Memo.docx) · [Interview guide](INTERVIEW_GUIDE.md) · [Résumé bullets](RESUME.md)
+
+## Evidence and limits
+
+This educational project screens six software companies and models one hypothetical transaction over 20 quarters. No approach, financing commitment, customer interview or investment performance is implied. AI assisted development, analysis and testing. The independent calculation refers to a separate implementation, without external audit assurance. The annual December 18 exercise and root-level reports are historical. Use **current/** for the five-year case.
+
+[Model audit](AUDIT.md) · [Three-way reconciliation](ThreeWay.csv) · [Bid calculations](IndependentFrontier.csv) · [Remaining diligence](OPEN_ISSUES.md) · [Validation](VALIDATION_REPORT.md) · [Run instructions](START_HERE.md)
+
+## Reproduce
+
+Use Node 22 and Python 3.12. Install with `npm ci` and `python -m pip install -r requirements.txt`. Run `npm start` and visit http://127.0.0.1:8088. Rebuild browser exports with `npm run build`. Run `python replay.py` against saved Excel results or `python ic_review.py` for the committee sensitivities. Fresh desktop validation uses `./verify-all.ps1` on Windows with Office and Edge. The live dashboard exports custom Excel, PowerPoint, Word and PDF files in the browser.
 
 [![Verify ATLAS](https://github.com/karthik0930raj-ship-it/atlas-capital/actions/workflows/check.yml/badge.svg)](https://github.com/karthik0930raj-ship-it/atlas-capital/actions/workflows/check.yml)
-
-[Independent financial audit](AUDIT.md) · [Excel reconciliation](ThreeWay.csv) · [Liquidity tests](CashAccess.csv) · [Recruiter walkthrough](RECRUITER.md) · [Voting and awards](Ownership.md) · [Financing evidence](PrecedentReview.md)
-
-**Reject the hypothetical take-private.** At a 25% premium to the December 21, 2026 close of $31.98, the offer costs $39.975 per share. The sponsor earns 1.86% annually over five years and loses more than half its capital in the downside. Even a zero-premium purchase exceeds the modeled ceiling.
-
-[Decision](current/Recommendation.pdf) · [Memo](current/Memo.pdf) · [Excel](current/Atlas.xlsx) · [Slides](current/Committee.pptx) · [Setup](START_HERE.md) · [Verification](VALIDATION_REPORT.md) · [Exceptions](OPEN_ISSUES.md)
-
-|USD millions except per share and returns|Proposed case|Best bid on $10m grid|
-|---|---:|---:|
-|Price|39.975|12.63923|
-|Senior debt|650|820|
-|Sponsor check|3,304.04|508.12|
-|Base MOIC|1.097×|2.488×|
-|Downside MOIC|0.454×|1.0003×|
-
-The standard $10m debt grid supports **$12.63** per share. A [finer $0.1m grid](FineVerification.csv) supports **$12.64** with $820.2m of senior debt. At that bid, 20.0023% base IRR and 1.00003× stress recovery leave almost no margin for error. No financing, rollover or offer is committed. The [December 18 standalone DCF](Evidence.md) is a separate valuation reference. See [commercial evidence](Commercial.md) and [model definitions](MODEL_METHODOLOGY.md).
-
-![Local investment committee screen](dashboard.png)
-
-## Try the investment decision
-
-Open **Business** and move recurring gross margin from −170 to +170 basis points. Apply the tested margin to update the live deal and exports. A full recovery raises the default IRR to only 3.36%. [Commercial analysis](Commercial.md) explains why the $67m cloud ARR increase coexists with an $11m fall in recurring gross profit.
-
-## What would justify the offer?
-
-The model attributes $545.69m of enterprise value to improved operations and loses $854.87m to multiple contraction. At fixed exit cash and debt, meeting the hurdle requires 21.35× EBITDA versus a 10.19× entry cap. Alternatively, growth alone would have to reach 21.86% annually in the recomputed base case. See [independent checks](InvestmentChecks.csv).
-
-Follow Overview → Business → Returns to review the decision, first 100 days, equity waterfall and reverse underwriting. The historical annual comparison is under Downloads. The original workbook retains that case for reproducibility.
-
-## Run the project
-
-Open index.html for the static dashboard. For local development use Node 22+, Python 3.11+, npm ci, python -m pip install -r requirements.txt and npm start. Browse to http://127.0.0.1:8088. Rebuild the hosted export bundle with npm run build after editing browser.mjs or report.cjs. Run python replay.py to reproduce calculations against saved Excel results. Full desktop checks require Windows, Edge and Office.
-
-This AI-assisted independent educational case has no institutional affiliation. Use the current folder for committee materials. Root-level reports and annual examples preserve the December 18 case. Source redistribution requires review.
-
-
-
