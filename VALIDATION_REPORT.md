@@ -1,5 +1,7 @@
 # Commercial sensitivity checks
 
+[Quarterly audit and corrections](AUDIT.md) · [26 paths](ThreeWay.csv) · [Cash access](CashAccess.csv). The existing revolver requires consent or replacement in this take-private. At least $131m of foreign cash must be usable to meet the opening reserve with no other funding.
+
 [CommercialChecks.csv](CommercialChecks.csv) covers 35 increments across the slider. Python reconstructs the recurring sales mix from four historical quarters and calculates the EBITDA effect, exit EV, MOIC and annual return independently of the browser implementation. The 140 comparisons use absolute tolerance 0.000001. Both models use the same public inputs and illustrative pass-through assumption.
 
 # Recruiter dashboard checks

@@ -1,5 +1,7 @@
 # December 22, 2026 checkpoint
 
+[Quarterly audit and corrections](AUDIT.md) · [26 paths](ThreeWay.csv) · [Cash access](CashAccess.csv). The existing revolver requires consent or replacement in this take-private. At least $131m of foreign cash must be usable to meet the opening reserve with no other funding.
+
 The December 21 [committee pack](current/Recommendation.pdf) supersedes the annual recommendation. Reject at $39.975. The quarterly sponsor ceiling is $12.63923 with $820m senior financing. The standard whole-cent bid is $12.63. A secondary $0.1m debt test supports $12.64 at $820.2m. There is no proposed execution.
 
 ## Delivered

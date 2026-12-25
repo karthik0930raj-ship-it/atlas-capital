@@ -12,7 +12,7 @@ function consideration(x,p){
 function quarters(a,x,stress=false){
  validIntegrated(a,x)
  let term=a.debt,junior=x.second,mezz=x.mezz,rcf=0,liquid=x.accessible,limitCarry=0
- let losses=[x.usLoss,x.foreignLoss],ppe=190,nwc=299,ia=x.uplift,dtl=ia*a.tax/100,addonGW=0,netIncome=0,addEquity=0
+ let losses=[x.usLoss,x.foreignLoss],ppe=183,nwc=299,ia=x.uplift,dtl=ia*a.tax/100,addonGW=0,netIncome=0,addEquity=0
  const rows=[],fail=[],loan=term+junior+mezz
  if(loan>=337*a.leverage||liquid<a.reserve)fail.push('Opening policy')
  const weights=[444,410,399,421],timing=[63,24,15,-102] // centered 2023-25 medians, uses positive
@@ -53,14 +53,16 @@ function quarters(a,x,stress=false){
    function pay(balance){let paid=Math.min(balance,sweep);liquid-=paid;sweep-=paid;return balance-paid}
    rcf=pay(rcf);term=pay(term);junior=pay(junior);mezz=pay(mezz)
    const debt=term+junior+mezz+rcf,paid=open+draw+pik-debt
-   ppe+=capex-depreciation;nwc+=investment;ia-=amort;dtl-=release;netIncome+=ni
+   const unamortized=Math.min(loan,term+junior+mezz)*x.debtFee/100*(1-(i+1)/(4*x.term))
+   const charge=(i?rows[i-1].unamortized:loan*x.debtFee/100)-unamortized
+   ppe+=capex-depreciation;nwc+=investment;ia-=amort;dtl-=release;netIncome+=ni-charge
    let coverageCash=cfads,service=interest+required
    for(let k=Math.max(0,i-3);k<i;k++){coverageCash+=rows[k].cfads;service+=rows[k].interest+rows[k].required}
    const dscr=service?coverageCash/service:999,lev=open/(core+addProfit)
    let breach=liquid<a.reserve-1e-7?'Liquidity':lev>=a.leverage||core+addProfit<=0?'Leverage':i>=3&&dscr<=a.coverage?'Trailing DSCR':''
    if(breach)fail.push('Q'+(i+1)+' '+breach)
    if(Math.abs(liquid-start-cfads+interest+paid-draw)>1e-6)throw Error('Cash movement')
-   rows.push({q:i+1,revenue,ebitda,depreciation,amort,interest,pik,allowed,limitCarry,usNOL:losses[0],foreignNOL:losses[1],cashTax,bookTax,ni,investment,capex,cfads,required,draw,paid,term,junior,mezz,rcf,debt,liquid,ppe,nwc,ia,dtl,addonGW,netIncome,addEquity,lev,dscr,breach})
+   rows.push({q:i+1,revenue,ebitda,depreciation,amort,interest,pik,allowed,limitCarry,usNOL:losses[0],foreignNOL:losses[1],cashTax,bookTax,ni:ni-charge,unamortized,investment,capex,cfads,required,draw,paid,term,junior,mezz,rcf,debt,liquid,ppe,nwc,ia,dtl,addonGW,netIncome,addEquity,lev,dscr,breach})
    if(liquid<-.00001)return {rows,fail,loan,stopped:true}
   }
   lastSales=sales
@@ -70,7 +72,7 @@ function quarters(a,x,stress=false){
 function dealAt(a,x,p,z){
  const paid=consideration(x,p),ev=paid.total-336,fees=paid.total*x.fee/100+z.loan*x.debtFee/100
  const uses=paid.total+96+fees,roll=paid.common*x.rollover/100,initial=uses-z.loan-roll
- const gw=paid.total-216-x.uplift*(1-a.tax/100)
+ const gw=paid.total-209-x.uplift*(1-a.tax/100)
  return {paid,ev,fees,uses,roll,initial,gw,valid:initial>0&&initial>=uses*a.minSponsor/100&&gw>=0}
 }
 function settle(a,x,z,d,turns,cost=x.exitFee){
@@ -92,8 +94,8 @@ function quarterlyCase(a,x,stress=false,p=x.spot*(1+a.premium/100)){
  if(exit.deficit>1e-6)z.fail.push('Maturity')
  for(const r of z.rows){
   r.assets=r.liquid+432-x.accessible+r.ppe+r.nwc+r.ia+r.addonGW+285+d.gw
-  r.liabilities=894+r.debt+r.dtl
-  r.equity=d.initial+d.roll-d.fees+r.netIncome+r.addEquity
+  r.liabilities=894+r.debt+r.dtl-r.unamortized
+  r.equity=d.initial+d.roll-d.paid.total*x.fee/100+r.netIncome+r.addEquity
   r.error=r.assets-r.liabilities-r.equity
   if(Math.abs(r.error)>1e-6)throw Error('Balance sheet')
  }

@@ -21,6 +21,6 @@ for grid,ref in zip(data['grid'],rows,strict=True):
  assert grid['label']==ref[0] and abs(grid['price']-float(ref[1]))<1e-7 and grid['debt']==float(ref[4]) and grid['capacity']==float(ref[5])
 assert abs(data['base']['initial']-((91.4+2.9)*31.98*1.25*1.02+96-650*.98))<1e-7
 assert data['decision']=='Reject' and 12.63<data['grid'][0]['price']<12.64
-paths=[Path(p) for p in files+['Atlas.xlsx','FineVerification.csv','TransactionBridge.csv','QuarterlyAssumptions.csv']]+sorted(Path('current').glob('*'))
+paths=[Path(p) for p in files+['ThreeWay.csv','CashAccess.csv','WC_Filings.csv','IndependentFrontier.csv','IndependentReturns.csv','Atlas.xlsx','FineVerification.csv','TransactionBridge.csv','QuarterlyAssumptions.csv']]+sorted(Path('current').glob('*'))
 Path('SHA256SUMS.txt').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.as_posix()+'\n' for p in paths if p.is_file() and not p.name.startswith('~')))
 print('Release checks passed')

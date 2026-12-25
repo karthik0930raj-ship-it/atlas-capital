@@ -18,7 +18,7 @@ try {
     $j++
    }
   }
-  $app.CalculateFull()
+  $app.CalculateFullRebuild()
   $end=$book.Worksheets.Item('QExit').Range('B1:C19').Value2
   foreach($k in 0,1){
    $name=@('QBase','QStress')[$k]
@@ -28,7 +28,7 @@ try {
     ,$vals
    }
    $exitData=foreach($r in 4,8,11,12,13,14,15,16){$end[$r,($k+1)]}
-   [pscustomobject]@{case=$case.name;scenario=$name;rows=$data;exit=$exitData;policy=$end[17,($k+1)]}
+   [pscustomobject]@{case=$case.name;scenario=$name;rows=$data;exit=$exitData;close=@(foreach($n in 2..15){$book.Worksheets.Item("CloseQ").Cells.Item($n,2).Value2});policy=$end[17,($k+1)]}
   }
  }
  $out | ConvertTo-Json -Depth 6 | Set-Content QuarterExcel.json

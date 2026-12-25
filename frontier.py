@@ -50,10 +50,10 @@ def search(j,m,tenths=False):
   if min(values(31.98*1.25))>=0:capacity=debt
   def passes(p):
    cost=p*94.3*1.02+96+.02*debt
-   if p*94.3<666 or cost*.7<debt:return False
+   if p*94.3<659 or cost*.7<debt:return False
    base,stress=values(p)
    return min(base/(1+(1.2**5-1)/.9),stress)>=cost-debt
-  low=max(666,(debt/.7-96-.02*debt)/1.02)/94.3+1e-8
+  low=max(659,(debt/.7-96-.02*debt)/1.02)/94.3+1e-8
   if not passes(low):continue
   high=100
   for _ in range(60):

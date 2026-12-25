@@ -1,5 +1,7 @@
 # Remaining issues | December 22 checkpoint
 
+[Quarterly audit and corrections](AUDIT.md) · [26 paths](ThreeWay.csv) · [Cash access](CashAccess.csv). The existing revolver requires consent or replacement in this take-private. At least $131m of foreign cash must be usable to meet the opening reserve with no other funding.
+
 **Reject.** This educational case does not authorize a trade, approach or financing. The primary recommendation uses December 21 prices. The older $1,040m limit and 3% rollover apply to the annual reference exercise only.
 
 ## Conditions for a live transaction

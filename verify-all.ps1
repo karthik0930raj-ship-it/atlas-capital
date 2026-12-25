@@ -23,7 +23,9 @@ Invoke-AtlasTest $py 'integrity.py'
 Get-FileHash Atlas.xlsx | Select-Object -ExpandProperty Hash
 
 Invoke-AtlasTest $py 'evidence_test.py'
-Invoke-AtlasTest $py 'release_check.py'
+foreach($step in 'filing_bridge.py','cash_access.py','check_rebuild.py','returns_audit.py','release_check.py'){
+ Invoke-AtlasTest $py $step
+}
 ./guard-test.ps1
 ./check-deck.ps1
 Invoke-AtlasTest $py 'investment_check.py'

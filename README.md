@@ -6,7 +6,7 @@
 
 [![Verify ATLAS](https://github.com/karthik0930raj-ship-it/atlas-capital/actions/workflows/check.yml/badge.svg)](https://github.com/karthik0930raj-ship-it/atlas-capital/actions/workflows/check.yml)
 
-[Recruiter walkthrough](RECRUITER.md) · [Voting and awards](Ownership.md) · [Financing evidence](PrecedentReview.md)
+[Independent financial audit](AUDIT.md) · [Excel reconciliation](ThreeWay.csv) · [Liquidity tests](CashAccess.csv) · [Recruiter walkthrough](RECRUITER.md) · [Voting and awards](Ownership.md) · [Financing evidence](PrecedentReview.md)
 
 **Reject the hypothetical take-private.** At a 25% premium to the December 21, 2026 close of $31.98, the offer costs $39.975 per share. The sponsor earns 1.86% annually over five years and loses more than half its capital in the downside. Even a zero-premium purchase exceeds the modeled ceiling.
 
